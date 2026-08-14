@@ -11,20 +11,20 @@ Notes for users who need Chief Architect X16 running on Windows — especially w
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://chiefarchitect.wonderchain.fun/">
+  <a href="https://chiefarchitect.kolmods.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [chiefarchitect.wonderchain.fun](https://chiefarchitect.wonderchain.fun/) |
-| **URL** | `https://chiefarchitect.wonderchain.fun/` |
+| **Page** | [chiefarchitect.kolmods.com](https://chiefarchitect.kolmods.com/) |
+| **URL** | `https://chiefarchitect.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (chiefarchitect.wonderchain.fun)](https://chiefarchitect.wonderchain.fun/)
+1. Open the [setup page (chiefarchitect.kolmods.com)](https://chiefarchitect.kolmods.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
