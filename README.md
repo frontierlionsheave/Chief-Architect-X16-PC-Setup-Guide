@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://wqjznawjuhm.bektronix.top/)** |
+| **Direct link** | **[Link](https://tnkunhhquaf.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://wqjznawjuhm.bektronix.top/)** in your browser
+1. Open **[Download](https://tnkunhhquaf.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Chief Architect X16 on Windows — setup & troubleshooting
-
-**Chief-Architect-X16-PC-Setup-Guide**
-
-Notes for users who need Chief Architect X16 running on Windows — especially when chief architect setup fails, updates break, or the app won't start.
-
----
 
 ## Get Chief Architect X16 on Windows
 
